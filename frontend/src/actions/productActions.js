@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'https://ecom-web-1-q44z.onrender.com';
+const API_URL = 'https://ecom-web-1-q44z.onrender.com/api';
 
 // List Products with search and filters
 export const listProducts = (queryParams = '') => async (dispatch) => {
