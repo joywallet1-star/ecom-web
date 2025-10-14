@@ -1,7 +1,7 @@
 const express = require('express');
 const router = express.Router();
 const Order = require('../models/Order');
-const Product = require('../models/Product');
+const Product = require('../models/product');
 const { protect } = require('../middleware/authMiddleware');
 
 // Apply auth middleware to all routes
