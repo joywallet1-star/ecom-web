@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://ecom-web-1-q44z.onrender.com';
 
 // Add to Cart
 export const addToCart = (product, qty) => async (dispatch, getState) => {
