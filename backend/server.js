@@ -10,11 +10,11 @@ app.use(cors());
 app.use(express.json());
 
 // Import routes
-const authRoutes = require('./routes/auth');
-const productRoutes = require('./routes/products');
-const orderRoutes = require('./routes/orders');
-const userRoutes = require('./routes/users');
-const uploadRoutes = require('./routes/uploads');
+const authRoutes = require('./routes/authRoutes'); // 🚨 FIX: Added 'Routes'
+const productRoutes = require('./routes/productRoutes'); // 🚨 FIX: Added 'Routes'
+const orderRoutes = require('./routes/orderRoutes'); // 🚨 FIX: Added 'Routes'
+const userRoutes = require('./routes/userRoutes'); // 🚨 FIX: Added 'Routes'
+const uploadRoutes = require('./routes/uploadRoutes'); // 🚨 FIX: Added 'Routes'
 
 // Use routes
 app.use('/api/auth', authRoutes);
