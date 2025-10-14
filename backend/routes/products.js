@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const Product = require('../models/Product');
+const Product = require('../models/product');
 
 // @desc    Fetch all products with search and filters
 // @route   GET /api/products
