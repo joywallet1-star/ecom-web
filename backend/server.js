@@ -25,11 +25,11 @@ app.use(cors(corsOptions));
 app.use(express.json());
 
 // Import routes (These are now correctly named and should fix the 404!)
-const authRoutes = require('./routes/authRoutes');
-const productRoutes = require('./routes/productRoutes');
-const orderRoutes = require('./routes/orderRoutes');
-const userRoutes = require('./routes/userRoutes');
-const uploadRoutes = require('./routes/uploadRoutes');
+const authRoutes = require('./routes/auth');      // Change from authRoutes
+const productRoutes = require('./routes/products'); // Change from productRoutes
+const orderRoutes = require('./routes/orders');    // Change from orderRoutes
+const userRoutes = require('./routes/users');      // Change from userRoutes
+const uploadRoutes = require('./routes/uploads');  // Change from uploadRoutes
 
 // Use routes
 app.use('/api/auth', authRoutes);
